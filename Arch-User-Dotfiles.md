@@ -4,5 +4,5 @@
 This is where I write my own wiki page just for information not any step or installation guide
 
 # Table of contents
-* [Home](google.com)
+* [Home](https://github.com/kynguyen98/dotfiles/wiki/Arch-User-Dotfiles)
 
