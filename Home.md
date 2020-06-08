@@ -4,7 +4,7 @@
 This is where I write my own wiki page just for information not any step or installation guide
 
 # Table of contents
-* [Home](https://github.com/kynguyen98/dotfiles/wiki/Arch-User-Dotfiles)
+* [Home](https://github.com/kynguyen98/dotfiles/wiki)
 * **General**
   * [Details](https://github.com/kynguyen98/dotfiles/wiki/Details)
   * Dependencies
