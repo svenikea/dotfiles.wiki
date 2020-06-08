@@ -6,7 +6,7 @@ This is where I write my own wiki page just for information not any step or inst
 # Table of contents
 * [Home](https://github.com/kynguyen98/dotfiles/wiki/Arch-User-Dotfiles)
 * **General**
-  * Details
+  * [Details](https://github.com/kynguyen98/dotfiles/wiki/Details)
   * Dependencies
     * Required dependencies
     * Optional dependencies
