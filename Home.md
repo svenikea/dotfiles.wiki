@@ -1,5 +1,5 @@
 # Welcome to the dotfiles wiki!
-![screenshot](https://github.com/kynguyen98/dotfiles/blob/master/images/pic1.png)
+![screenshot](https://github.com/kynguyen98/dotfiles/blob/master/images/pic2.png)
 
 This is where I write my own wiki page just for information not any step or installation guide
 
