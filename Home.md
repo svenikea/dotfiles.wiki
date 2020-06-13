@@ -8,6 +8,7 @@ This is where I write my own wiki page just for information not any step or inst
 * **General**
   * [Details](https://github.com/kynguyen98/dotfiles/wiki/Details)
   * [Dependencies](https://github.com/kynguyen98/dotfiles/wiki/Dependencies)
+  * [Packages](https://github.com/manilarome/the-glorious-dotfiles/wiki/Recommended)
 * **Working progress**
 * **Info**
 
