@@ -7,4 +7,4 @@
 
 
 # Recommend fonts for neovim and other terminal-based application to have icons 
-* **Nerd-fonts**: ```nerdfont-complete``` or use this [link](https://github.com/ryanoasis/nerd-fonts) to patch your own font
+* **Nerd-fonts**: ```nerdfont-complete``` or follow [ryanoasis](https://github.com/ryanoasis/nerd-fonts) to patch your own font
