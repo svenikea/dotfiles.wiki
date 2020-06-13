@@ -3,6 +3,11 @@ Dependencies required for this setup to work properly
 # **Required Dependencies**
 |**Package**|**Description**|**Why we need it**|
 |-----------|----------------|------------------|
+|```xorg-server```|Xorg X server|Required for the stock setup|
+|```xorg-twm```|Tab Window Manager for the X Window System|For basic tab switching|
+|```xterm```|X Terminal Emulator|Basic terminal emulator|
+|```xorg-xinit```|X.Org initialization program|Allow to start Xorg display server|
+|```xorg-xclock```|X clock|To display basic clock|
 |[awesomewm-git](https://aur.archlinux.org/awesome-git.git)|Highly configurable framework window manager|Because the community version will not work on this setup so the git version is required|
 |[picom-git](https://aur.archlinux.org/picom-git.git)|X compositor (fork of compton) (git-version)|We need it for transparency effect for every window open|
 |[LighDM](https://github.com/canonical/lightdm)|Display manager for login|For sleep, suspend and hibernate feature|
@@ -14,7 +19,20 @@ To have best experience and the same look as [my screenshot](https://github.com/
 |**Package**|**Description**|**Why we need it**|
 |-----------|----------------|------------------|
 |[awesomewm-wm-widgets](https://github.com/streetturtle/awesome-wm-widgets)|Widgets for Awesome Window Manager|All the widget necessary to make it look like in the picture|
-|nitrogen|Background browser and setter for X windows|For background switch for every boot|
-|[termite-git](https://aur.archlinux.org/termite-git.git)|A simple VTE-based terminal|Obvious you can't just ```Crtl``` + ```Alt``` + ```F1,F2,F3``` everytime you open a terminal|
-|vicious|Widgets for the Awesome window manager|Enable to use widgets|
-|[redshift-git](https://aur.archlinux.org/redshift-git.git)|Adjusts the color temperature of your screen according to your surroundings (development version)|Best for night owl|
+|```nitrogen```|Background browser and setter for X windows|For background switch for every boot|
+|[termite-git](https://aur.archlinux.org/termite-git.git)|A simple VTE-based terminal|Obvious you can't just ```Crtl``` + ```Alt``` + ```F1,F2,F3``` everytime you want to access the terminal|
+|```vicious```|Widgets for the Awesome window manager|Enable to use widgets|
+|[redshift-git](https://aur.archlinux.org/redshift-git.git)|Adjusts the color temperature of your screen according to your surroundings (development version)|Best for night owl users|
+|[ranger-git](https://aur.archlinux.org/ranger-git.git)|A simple, vim-like file manager|Because it highly customizable and consume fewer resources than other GUI-like file explorers |
+|```acpi``` ```acpi_call``` ```acpid```|Client for battery, power, and thermal readings|Modules for the battery widget|
+|```xautolock```|An automatic X screen-locker/screen-saver|It will detect your activity for locking the session|
+|[xfce4-power-manager-git](https://aur.archlinux.org/xfce4-power-manager-git.git)|Power manager for Xfce desktop|Support for lock and suspend the system|
+|```xclip```|Command line interface to the X11 clipboard|Enable copy paste command|
+|```blueman```|GTK+ Bluetooth Manager|You don't have to type in command for Bluetooth connection|
+|```alsa-utils``` ```pulseaudio``` ```pulseaudio-alsa``` ```pulseaudio-bluetooth```|Sound and Bluetooth control|Obviously for media consumption|
+|[dmenu-git](https://aur.archlinux.org/dmenu-git.git)|A generic menu for X|Replace the stock menu in awesomewm|
+|```lightdm-gtk-greeter```|GTK+ greeter for LightDM|A better looking login screen|
+|[awesome-freedesktop-git](https://aur.archlinux.org/awesome-freedesktop-git.git)|Freedesktop.org compliant desktop entries and menu for Awesome WM|Right click open menu list|
+|```neofetch```|A CLI system information tool written in BASH that supports displaying|To print system information when start a new terminal|
+|```neovim```|Fork of Vim aiming to improve user experience, plugins, and GUIs|A superior text editor|
+|```htop```|Interactive process viewer|To show running process ID's|
