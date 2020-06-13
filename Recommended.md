@@ -1,0 +1,1 @@
+Recommended packages for ricing up the setup
