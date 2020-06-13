@@ -19,8 +19,6 @@ To have best experience and the same look as [my screenshot](https://github.com/
 |**Package**|**Description**|**Why we need it**|
 |-----------|----------------|------------------|
 |[awesomewm-wm-widgets](https://github.com/streetturtle/awesome-wm-widgets)|Widgets for Awesome Window Manager|All the widget necessary to make it look like in the picture|
-|```nitrogen```|Background browser and setter for X windows|For background switch for every boot|
-|[termite-git](https://aur.archlinux.org/termite-git.git)|A simple VTE-based terminal|Obvious you can't just ```Crtl``` + ```Alt``` + ```F1,F2,F3``` everytime you want to access the terminal|
 |```vicious```|Widgets for the Awesome window manager|Enable to use widgets|
 |[redshift-git](https://aur.archlinux.org/redshift-git.git)|Adjusts the color temperature of your screen according to your surroundings (development version)|Best for night owl users|
 |[ranger-git](https://aur.archlinux.org/ranger-git.git)|A simple, vim-like file manager|Because it highly customizable and consume fewer resources than other GUI-like file explorers |
@@ -28,11 +26,9 @@ To have best experience and the same look as [my screenshot](https://github.com/
 |```xautolock```|An automatic X screen-locker/screen-saver|It will detect your activity for locking the session|
 |[xfce4-power-manager-git](https://aur.archlinux.org/xfce4-power-manager-git.git)|Power manager for Xfce desktop|Support for lock and suspend the system|
 |```xclip```|Command line interface to the X11 clipboard|Enable copy paste command|
-|```blueman```|GTK+ Bluetooth Manager|You don't have to type in command for Bluetooth connection|
 |```alsa-utils``` ```pulseaudio``` ```pulseaudio-alsa``` ```pulseaudio-bluetooth```|Sound and Bluetooth control|Obviously for media consumption|
 |[dmenu-git](https://aur.archlinux.org/dmenu-git.git)|A generic menu for X|Replace the stock menu in awesomewm|
 |```lightdm-gtk-greeter```|GTK+ greeter for LightDM|A better looking login screen|
 |[awesome-freedesktop-git](https://aur.archlinux.org/awesome-freedesktop-git.git)|Freedesktop.org compliant desktop entries and menu for Awesome WM|Right click open menu list|
 |```neofetch```|A CLI system information tool written in BASH that supports displaying|To print system information when start a new terminal|
-|```neovim```|Fork of Vim aiming to improve user experience, plugins, and GUIs|A superior text editor|
 |```htop```|Interactive process viewer|To show running process ID's|
