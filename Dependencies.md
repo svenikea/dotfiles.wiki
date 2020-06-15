@@ -1,5 +1,6 @@
 Dependencies required for this setup to work properly 
 
+* I assume you are on a fresh install of Arch Linux then xorg packages are required but if you already installed Arch Linux and it dotfiles then no need to download then just skip to **awesomewm-git**
 # **Required Dependencies**
 |**Package**|**Description**|**Why we need it**|
 |-----------|----------------|------------------|
