@@ -1,6 +1,6 @@
 # Arch Linux setup
 ## Distribution
-* Obviously the title said for it self, you need Arch Linux installed on your computer and you can get it from [here](https://www.archlinux.org/download/). But you intended to do manually then any Linux distribution can be apply in this github
+* Obviously the title said for it self, you need Arch Linux installed on your computer and you can get it from [here](https://www.archlinux.org/download/). But if you intended to do manually and change your dotfiles, then any Linux distribution can apply in this github
 
 ## Start up 
 * I choose [awesomewm](https://aur.archlinux.org/packages/awesome-git/) as my window manager
