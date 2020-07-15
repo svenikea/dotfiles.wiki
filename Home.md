@@ -12,4 +12,4 @@ This is where I write my own wiki page just for information not any step or inst
   * [Getting started](https://github.com/kynguyen98/dotfiles/wiki/Getting-started)
 * **Working progress**
 * **Info**
-
+* **TO DO**
