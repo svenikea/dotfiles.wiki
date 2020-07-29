@@ -6,6 +6,8 @@ Dependencies required for this setup to work properly
 |-----------|----------------|------------------|
 |```xorg-server```|Xorg X server|Required for the stock setup|
 |```xorg-twm```|Tab Window Manager for the X Window System|For basic tab switching|
+|```xorg-xbacklight```|Screen brightness|To control the screen brightness on laptop|
+|```tlp```|Power Management|This is very useful on laptop|
 |```xterm```|X Terminal Emulator|Basic terminal emulator|
 |```xorg-xinit```|X.Org initialization program|Allow to start Xorg display server|
 |```xorg-xclock```|X clock|To display basic clock|
