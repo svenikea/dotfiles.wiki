@@ -4,8 +4,10 @@
 
 ## Start up 
 * I choose [awesomewm](https://aur.archlinux.org/packages/awesome-git/) as my window manager
-* For terminal I use [termite](https://aur.archlinux.org/packages/termite-git/)
+* For terminal I use [kitty](https://aur.archlinux.org/kitty-git.git)
 * [picom](https://aur.archlinux.org/packages/picom-git/) for compositor 
-* Widgets from [streetturtle](https://github.com/streetturtle/awesome-wm-widgets) 
+* Widgets from [lain](https://aur.archlinux.org/lain-git.git) 
 * Wallpapers I downloaded from Luke Smith [github](https://github.com/LukeSmithxyz/wallpapers)
+* Office suite I use [freeoffice](https://aur.archlinux.org/freeoffice.git)
+
  
