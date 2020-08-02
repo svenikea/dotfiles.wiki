@@ -8,6 +8,6 @@
 * [picom](https://aur.archlinux.org/packages/picom-git/) for compositor 
 * Widgets from [lain](https://aur.archlinux.org/lain-git.git) 
 * Wallpapers I downloaded from Luke Smith [github](https://github.com/LukeSmithxyz/wallpapers)
-* Office suite I use [freeoffice](https://aur.archlinux.org/freeoffice.git)
+
 
  
