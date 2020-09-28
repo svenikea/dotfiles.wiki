@@ -32,6 +32,8 @@ To have best experience and the same look as [my screenshot](https://github.com/
 |```lightdm-gtk-greeter```|GTK+ greeter for LightDM|A better looking login screen|
 |```light-locker```|A simple session locker for LightDM|for lock when idle or close lid|
 |```neofetch```|A CLI system information tool written in BASH that supports displaying|To print system information when start a new terminal|
+|```ncmpcpp```|An mpd client|For shell GUI that highly customizable|
+|```mpd```|An MPD server|ncnmpcpp use this as a pulse server for listening to music|
 |[redshift-git](https://aur.archlinux.org/redshift-git.git)|Adjusts the color temperature of your screen according to your surroundings (development version)|Best for night owl users|
 |[ranger-git](https://aur.archlinux.org/ranger-git.git)|A simple, vim-like file manager|Because it highly customizable and consume fewer resources than other GUI-like file explorers |
 |```vicious```|Widgets for the Awesome window manager|Enable to use widgets|
