@@ -1,12 +1,12 @@
-- [ ] Working on to implement icons for each widget
+- [x] Working on to implement icons for each widget
 - [x] Suspend and sleep need more optimize 
-- [ ] Fix the p symbol on vim when using ranger
+- [x] Fix the p symbol on vim when using ranger
 - [ ] Improving light-locker
 - [x] Improving lock screen theme
 - [ ] Notification popup
 - [x] Tag lists
 - [x] Manual awesome
-- [ ] Freedesktop icon fix
+- [x] Freedesktop icon fix
 - [ ] idle lock and suspend
-- [ ] responsive icon for widget
+- [x] responsive icon for widget
 
