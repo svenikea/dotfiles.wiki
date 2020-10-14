@@ -40,3 +40,31 @@ This is not a solution but a workaround
 
 
 </details>
+
+<details>
+<summary><b>Awesome not working<b></summary>
+<br>
+
+* Because of Gnome it built in in Ubuntu and my Awesomewm is using the git version so it's not going to work 
+
+* Follow this step 
+  ```
+  sudo apt build-dep awesome
+  git clone https://github.com/awesomewm/awesome
+  cd awesome
+  make package
+  sudo apt install ./*.deb
+  ```
+* If some how the first command said can't find lobx or something like that you'll need to go to the software center and add download binary option
+
+* Create this file ```/usr/share/xsessions/awesome.desktop```
+  ```
+   [Desktop Entry]
+   Name=Awesome
+   Comment=Tiling Window Manager
+   Type=Application
+   Exec=/usr/bin/awesome
+   TryExec=/usr/bin/awesome
+   ```
+* Then reboot and you should able to login in awesomewm
+</details>
