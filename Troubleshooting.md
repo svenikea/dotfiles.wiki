@@ -45,7 +45,7 @@ This is not a solution but a workaround
 <summary><b>Awesome not working<b></summary>
 <br>
 
-* Because of Gnome it built in in Ubuntu and my Awesomewm is using the git version so it's not going to work 
+* Because of Gnome it built-in in Ubuntu and my Awesomewm is using the git version so it's not going to work 
 
 * Follow this step 
   ```
@@ -55,7 +55,7 @@ This is not a solution but a workaround
   make package
   sudo apt install ./*.deb
   ```
-* If some how the first command said can't find lobx or something like that you'll need to go to the software center and add download binary option
+* If somehow the first command said can't find lobx or something like that you'll need to go to the software center and add download binary option
 
 * Create this file ```/usr/share/xsessions/awesome.desktop```
   ```
@@ -67,4 +67,40 @@ This is not a solution but a workaround
    TryExec=/usr/bin/awesome
    ```
 * Then reboot and you should able to login in awesomewm
+</details>
+
+<details>
+<summary><b>Ranger failed to start<b></summary>
+<br>
+For some reason Ubuntu doesn't set its latest python as default and this dotfiles use the latest python which is 3.8.6
+
+First, we need to set python3 as default by issuing this command
+
+```
+sudo update-alternatives --config python
+```
+
+If it says ```update-alternatives: error: no alternatives for python3``` then do the following
+
+```
+sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.6 1
+```
+Then:
+
+```
+sudo update-alternatives --config python
+```
+
+We also need exports python environment in our ```.bashrc``` file 
+
+```
+export PYTHONPATH=/usr/local/lib/python3.6/dist-packages
+```
+
+And Finally: 
+
+* Install the ```ranger-fm``` with pip
+
+  ```pip install ranger-fm```
+
 </details>
