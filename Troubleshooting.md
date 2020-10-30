@@ -118,7 +118,9 @@ This is a bug in ubuntu 18.04 and apprently using unity has no issues but when r
 sudo systemctl restart NetworkManager
 ```
 
-* This will restart the internet and it should be working
+This will restart the internet and it should be working. However, after 3-5 minutes the internet stop working again* so instead just disable and re-enable the service again for future proof
+
+
 
 
 </details>
