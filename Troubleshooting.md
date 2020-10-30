@@ -104,3 +104,21 @@ And Finally:
   ```pip install ranger-fm```
 
 </details>
+
+<details>
+<summary><b>Sleep kills internet connection<b></summary>
+<br>
+
+This is a bug in ubuntu 18.04 and apprently using unity has no issues but when running bare bone windows manager this is a big hassle 
+
+* This is a temporary solution but it will work
+
+* Run this command: 
+```
+sudo systemctl restart NetworkManager
+```
+
+* This will restart the internet and it should be working
+
+
+</details>
