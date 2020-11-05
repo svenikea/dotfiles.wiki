@@ -124,3 +124,20 @@ This will restart the internet and it should be working. However, after 3-5 minu
 
 
 </details>
+
+<details>
+<summary><b>Can't use apt because some proces is using it<b></summary>
+<br>
+
+There are two solutions:
+
+* The first one is **rebooting**
+* This solution however is for people who don't want to reboot:
+```
+sudo rm /var/lib/dpkg/lock*
+sudo rm /var/cache/apt/archives/lock
+sudo rm /var/lib/apt/lists/lock
+sudo dpkg --configure -a
+```
+
+</details>
