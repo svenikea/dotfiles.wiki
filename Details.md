@@ -7,7 +7,7 @@
 * For terminal I use [kitty](https://aur.archlinux.org/kitty-git.git)
 * [picom](https://aur.archlinux.org/packages/picom-git/) for compositor 
 * Widgets from [lain](https://aur.archlinux.org/lain-git.git) 
-* Wallpapers I downloaded from Luke Smith [github](https://github.com/LukeSmithxyz/wallpapers)
+* Wallpapers I downloaded from [DiscoBiscuit99](https://github.com/DiscoBiscuit99/wallpapers)
 
 
  
