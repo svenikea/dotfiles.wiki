@@ -141,3 +141,24 @@ sudo dpkg --configure -a
 ```
 
 </details>
+
+<details>
+<summary><b>Can't use Virt-Manager with QEMU<b></summary>
+<br>
+Virt-manager and QEMU usually require sudo to run but we can add non-root user to libvirtd group so non-root user can run virt-manager
+
+We will create polkit rule by using libvirt group. Create a file like
+```
+/etc/polkit-1/rules.d/80-libvirt.rules
+```
+
+And put following content to the file. This rule will give ```libvirt``` groups users access to the virtualization capabilities without password.
+
+```
+polkit.addRule(function(action, subject) {
+ if (action.id == "org.libvirt.unix.manage" && subject.local && subject.active && subject.isInGroup("libvirt")) {
+ return polkit.Result.YES;
+ }
+});
+```
+</details>
