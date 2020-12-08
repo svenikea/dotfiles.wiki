@@ -29,6 +29,7 @@ To have best experience and the same look as [my screenshot](https://github.com/
 |[dmenu-git](https://aur.archlinux.org/dmenu-git.git)|A generic menu for X|Replace the stock menu in awesomewm|
 |```feh```|Fast and light imlib2-based image viewer|for viewing image and setting wallpapers|
 |```htop```|Interactive process viewer|To show running process ID's|
+|[picom-jonaburg-git](https://aur.archlinux.org/picom-jonaburg-git.git)|a standalone compositor for Xorg|this will add blur, animation effect|
 |```lightdm-gtk-greeter```|GTK+ greeter for LightDM|A better looking login screen|
 |```light-locker```|A simple session locker for LightDM|for lock when idle or close lid|
 |```neofetch```|A CLI system information tool written in BASH that supports displaying|To print system information when start a new terminal|
