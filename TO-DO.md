@@ -11,3 +11,6 @@
 - [x] responsive icon for widget
 - [x] Tap to click support
 - [x] Adding icons
+- [] Rounded client corner
+- [] Music widget
+- [] Transparency background 
