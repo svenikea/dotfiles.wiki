@@ -10,4 +10,4 @@
 - [ ] idle lock and suspend
 - [x] responsive icon for widget
 - [x] Tap to click support
-
+- [x] Adding icons
