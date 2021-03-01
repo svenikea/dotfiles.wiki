@@ -10,3 +10,7 @@
 # Recommend fonts for neovim and other terminal-based application to have icons 
 * **Nerd-fonts**: ```nerdfont-complete``` or follow [ryanoasis](https://github.com/ryanoasis/nerd-fonts) to patch your own font
 * **File icons** [alexanderjeurissen](https://github.com/alexanderjeurissen/ranger_devicons)
+
+# Switching default time format
+* It's easy to change the time format from 24-hours to 12-hours, just need to add this line 
+```" %a %b %d, %I:%M %P"``` in ```mytextclock = wibox.widget.textclock()```, it's pretty easy
