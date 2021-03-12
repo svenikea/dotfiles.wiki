@@ -162,3 +162,17 @@ polkit.addRule(function(action, subject) {
 });
 ```
 </details>
+
+<details>
+<summary><b>Another composite manager is already runningg<b></summary>
+<br>
+Ubuntu use mutter as a default compositor manager so we need to uninstall it
+
+* Unisntall mutter
+
+  ```sudo apt-get remove --purge --autoremove mutter```
+
+* Now you can use the effect from picom
+
+
+</details>
