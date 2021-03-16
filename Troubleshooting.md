@@ -176,3 +176,17 @@ Ubuntu use mutter as a default compositor manager so we need to uninstall it
 
 
 </details>
+
+<details>
+<summary><b>w3mingdisplay executable not found<b></summary>
+<br>
+TO fix this in ubuntu try to install ```w3m-img`` package
+
+* Install ```w3-img``
+
+  ```sudo apt-get install w3m-img```
+
+* Now you can preview image in ranger
+
+
+</details>
