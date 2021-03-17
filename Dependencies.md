@@ -32,6 +32,7 @@ To have best experience and the same look as [my screenshot](https://github.com/
 |[picom-jonaburg-git](https://aur.archlinux.org/picom-jonaburg-git.git)|a standalone compositor for Xorg|this will add blur, animation effect|
 |```lightdm-gtk-greeter```|GTK+ greeter for LightDM|A better looking login screen|
 |```light-locker```|A simple session locker for LightDM|for lock when idle or close lid|
+|```lxappearance```|Feature-rich GTK+ theme switcher of the LXDE Desktop|For switching themes, icons and more|
 |```neofetch```|A CLI system information tool written in BASH that supports displaying|To print system information when start a new terminal|
 |[imagemagick-full](https://aur.archlinux.org/imagemagick-full.git)|An image viewing/manipulation program (Q32 HDRI with all features)|Very useful and command-line friendly|
 |```mpd```|An MPD server|ncnmpcpp use this as a pulse server for listening to music|
