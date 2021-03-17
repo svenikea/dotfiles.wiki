@@ -8,6 +8,7 @@
 * [picom](https://aur.archlinux.org/packages/picom-git/) for compositor 
 * Widgets from [lain](https://aur.archlinux.org/lain-git.git) 
 * Wallpapers I downloaded from [DiscoBiscuit99](https://github.com/DiscoBiscuit99/wallpapers)
+* For the icon theme. I use ```papirus-icon-theme```
 
 
  
