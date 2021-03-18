@@ -7,6 +7,7 @@
 - [x] Tag lists
 - [x] Manual awesome
 - [x] Freedesktop icon fix
+- [x] New modernized icon
 - [ ] idle lock and suspend
 - [x] responsive icon for widget
 - [x] Tap to click support
