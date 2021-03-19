@@ -36,7 +36,6 @@ To have best experience and the same look as [my screenshot](https://github.com/
 |```neofetch```|A CLI system information tool written in BASH that supports displaying|To print system information when start a new terminal|
 |[imagemagick-full](https://aur.archlinux.org/imagemagick-full.git)|An image viewing/manipulation program (Q32 HDRI with all features)|Very useful and command-line friendly|
 |```mpd```|An MPD server|ncnmpcpp use this as a pulse server for listening to music|
-|```mpd```|An MPD server|ncnmpcpp use this as a pulse server for listening to music|
 |[redshift-git](https://aur.archlinux.org/redshift-git.git)|Adjusts the color temperature of your screen according to your surroundings (development version)|Best for night owl users|
 |[ranger-git](https://aur.archlinux.org/ranger-git.git)|A simple, vim-like file manager|Because it highly customizable and consume fewer resources than other GUI-like file explorers |
 |```rofi```|App Launcher|For window switcher, ssh-launcher, etc|
