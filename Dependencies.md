@@ -38,7 +38,7 @@ To have best experience and the same look as [my screenshot](https://github.com/
 |```mpd```|An MPD server|ncnmpcpp use this as a pulse server for listening to music|
 |[redshift-git](https://aur.archlinux.org/redshift-git.git)|Adjusts the color temperature of your screen according to your surroundings (development version)|Best for night owl users|
 |[ranger-git](https://aur.archlinux.org/ranger-git.git)|A simple, vim-like file manager|Because it highly customizable and consume fewer resources than other GUI-like file explorers |
-|```rofi```|App Launcher|For window switcher, ssh-launcher, etc|
+|[rofi-git](https://aur.archlinux.org/rofi-git.git)|App Launcher|For window switcher, ssh-launcher, etc|
 |```xclip```|Command line interface to the X11 clipboard|Enable copy paste command|
 |```xautolock```|An automatic X screen-locker/screen-saver|It will detect your activity for locking the session|
 |[xfce4-power-manager-git](https://aur.archlinux.org/xfce4-power-manager-git.git)|Power manager for Xfce desktop|Support for lock and suspend the system|
