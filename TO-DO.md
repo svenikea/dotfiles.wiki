@@ -8,10 +8,11 @@
 - [x] Manual awesome
 - [x] Freedesktop icon fix
 - [x] New modernized icon
-- [ ] idle lock and suspend
+- [x] idle lock and suspend
 - [x] responsive icon for widget
 - [x] Tap to click support
 - [x] Adding icons
 - [ ] Rounded client corner
 - [ ] Music widget
 - [ ] Transparency background 
+- [ ] MPD automatically play the next song
