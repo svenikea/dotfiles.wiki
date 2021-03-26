@@ -1,4 +1,4 @@
-# Ubuntu 18.04 Gnome setup
+# Ubuntu 18.04 setup
 <details>
 <summary><b>Sound not working<b></summary>
 <br>
