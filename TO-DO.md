@@ -16,3 +16,5 @@
 - [ ] Music widget
 - [ ] Transparency background 
 - [ ] MPD automatically play the next song
+- [ ] Fixing lightdm AD user problem (unable to save AD user session after logout or shutdown/sleep/reboot)
+- [x] Fixing fresh install Linux with samba that can't connect to windows file system
