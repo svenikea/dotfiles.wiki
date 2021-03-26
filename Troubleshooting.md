@@ -187,6 +187,15 @@ TO fix this in ubuntu try to install ```w3m-img`` package
   ```sudo apt-get install w3m-img```
 
 * Now you can preview image in ranger
+</details>
+<details>
+<summary><b>Thunar can't connect to NAS server<b></summary>
+<br>
+TO fix this in ubuntu try to install ```gvfs-backends, gvfs-common, gvfs-fuse etc`` package
 
+* Install ```gvfs-backends, gvfs-common, gvfs-fuse etc```
 
+```sudo apt-get install gvfs-backends gvfs-common gvfs-fuse etc```
+
+* Now you can connect to NAS server by typing ```samba://<IP Address>```
 </details>
