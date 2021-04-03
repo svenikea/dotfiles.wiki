@@ -1,5 +1,4 @@
-Dependencies required for this setup to work properly 
-
+# Dependencies for this setup to work properly 
 * I assume you are on a fresh install of Arch Linux then xorg packages are required but if you already installed Arch Linux and it dotfiles then no need to download then just skip to **awesomewm-git**
 # **Required Dependencies**
 |**Package**|**Description**|**Why we need it**|
@@ -14,6 +13,8 @@ Dependencies required for this setup to work properly
 |```kitty```|A modern, hackable, featureful, OpenGL-based terminal emulator|Basic terminal emulator|
 |```xorg-xinit```|X.Org initialization program|Allow to start Xorg display server|
 |```xorg-xclock```|X clock|To display basic clock|
+|```xf86-video-intel``` ```mesa``` ``````libva-intel-driver``````|Intel Graphic driver|These are required to boot to a GUI|
+
 
 
 # **Optional Dependencies**
