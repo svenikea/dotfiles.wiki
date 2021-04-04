@@ -5,7 +5,6 @@
 |-----------|----------------|------------------|
 |[awesomewm-git](https://aur.archlinux.org/awesome-git.git)|Highly configurable framework window manager|Because the community version will not work on this setup so the git version is required|
 |[LighDM](https://github.com/canonical/lightdm)|Display manager for login|For sleep, suspend and hibernate feature|
-|[picom-git](https://aur.archlinux.org/picom-git.git)|X compositor (fork of compton) (git-version)|We need it for transparency effect for every window open|
 |```tlp```|Power Management|This is very useful on laptop|
 |```xorg-server```|Xorg X server|Required for the stock setup|
 |```xorg-twm```|Tab Window Manager for the X Window System|For basic tab switching|
@@ -40,6 +39,7 @@ To have best experience and the same look as [my screenshot](https://github.com/
 |[redshift-git](https://aur.archlinux.org/redshift-git.git)|Adjusts the color temperature of your screen according to your surroundings (development version)|Best for night owl users|
 |[ranger-git](https://aur.archlinux.org/ranger-git.git)|A simple, vim-like file manager|Because it highly customizable and consume fewer resources than other GUI-like file explorers |
 |[rofi-git](https://aur.archlinux.org/rofi-git.git)|App Launcher|For window switcher, ssh-launcher, etc|
+|[picom-git](https://aur.archlinux.org/picom-git.git)|X compositor (fork of compton) (git-version)|We need it for transparency effect for every window open|
 |```xclip```|Command line interface to the X11 clipboard|Enable copy paste command|
 |```xautolock```|An automatic X screen-locker/screen-saver|It will detect your activity for locking the session|
 |[xfce4-power-manager-git](https://aur.archlinux.org/xfce4-power-manager-git.git)|Power manager for Xfce desktop|Support for lock and suspend the system|
