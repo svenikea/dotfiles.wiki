@@ -20,4 +20,4 @@
 - [x] Fixing fresh install Linux with samba that can't connect to windows file system
 - [x] Implement a splash screen when booting up
 - [ ] Thunar open terminal here
-- [ ] Grub theme
+- [x] Grub theme
