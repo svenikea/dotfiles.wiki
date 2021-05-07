@@ -199,3 +199,29 @@ TO fix this in ubuntu try to install ```gvfs-backends, gvfs-common, gvfs-fuse et
 
 * Now you can connect to NAS server by typing ```samba://<IP Address>```
 </details>
+
+# Arch Setup
+<details>
+<summary><b>Unable to use virsh without root privilege <b></summary>
+<br>
+
+To fix this in Arch Linux try copy the libvirt config from ```/etc/libvirt/libvirt.conf``` to ```$XDG_CONFIG_HOME/libvirt/libvirt.conf```
+
+
+```cat /etc/libvirt/libvirt.conf > $XDG_CONFIG_HOME/libvirt/libvirt.conf```
+
+* Uncomment these line 
+
+```
+uri_default = "qemu:///system"
+uri_aliases = [
+  "hail=qemu+ssh://root@hail.cloud.example.com/system",
+  "sleet=qemu+ssh://root@sleet.cloud.example.com/system",
+]
+```
+* Restart libvirt systemd
+
+```
+sudo systemctl restart libvirtd
+```
+</details>
