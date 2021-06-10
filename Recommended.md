@@ -56,3 +56,13 @@ ls -s /lib/systemd/system/power_control.service /etc/systemd/system/multi-user.t
 sudo systemctl start power_control.service
 ```
 * Or you could just make a script and run it when AwesomeWM start 
+
+# Enable open terminal here on Thunar File Manager 
+
+* Go to **Edit**/**Custom configuration actions...**/**Open a Terminal here** 
+
+* Then add this command in the Command field
+
+```sh
+sh -c "cd %f && lxterminal"
+```
