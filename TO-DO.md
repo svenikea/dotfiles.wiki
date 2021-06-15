@@ -21,3 +21,4 @@
 - [x] Implement a splash screen when booting up
 - [ ] Thunar open terminal here
 - [x] Grub theme
+- [ ] Left mouse click to exit menu
