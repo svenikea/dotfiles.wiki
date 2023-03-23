@@ -26,6 +26,21 @@ Section "InputClass"
 EndSection
 ```
 
+# Nvidia Optimus QT start at boot
+* Create this file ```~/.config/system/user/nvidia-optimus-qt.service``` then enable it
+```
+[Unit]
+Description=Optimus Manager
+[Service]
+Type=simple
+Restart=always
+RestartSec=1
+ExecStart=/usr/bin/optimus-manager-qt
+
+[Install]
+WantedBy=graphical-session.target
+```
+
 # Power management
 * If you are using a laptop then ```tlp``` is a great method to control your battery usage 
 * Then you enable by using these two command 
