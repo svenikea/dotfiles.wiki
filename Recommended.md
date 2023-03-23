@@ -28,34 +28,16 @@ EndSection
 
 # Power management
 * If you are using a laptop then ```tlp``` is a great method to control your battery usage 
-* Create this file ```/lib/systemd/system/power_control.service```
+* Then you enable by using these two command 
+```
+sudo systemctl enable tlp.service && sudo systemctl start tlp.service
+```
+>If there's any warning about rfkill then proceed to typing this command
 
 ```
-[Unit]
-Description=Laptop Power Management
-
-[Service]
-ExecStart=/usr/bin/tlp start 
-Restart=on-failure
-RestartSec=5s
-
-[Install]
-WantedBy=multi-user.target
-```
-* Then you enable by either using these two command 
-```
-sudo systemctl enable power_control.service
-```
-or
-```
-ls -s /lib/systemd/system/power_control.service /etc/systemd/system/multi-user.target.wants
+sudo systemctl mask systemd-rfkill.socket
 ```
 
-* Then you start it with 
-```
-sudo systemctl start power_control.service
-```
-* Or you could just make a script and run it when AwesomeWM start 
 
 # Enable open terminal here on Thunar File Manager 
 
