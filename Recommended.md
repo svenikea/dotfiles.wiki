@@ -41,9 +41,26 @@ ExecStart=/usr/bin/optimus-manager-qt
 WantedBy=graphical-session.target
 ```
 
+# SSH Agent
+* Sometimes when we add SSH key into ssh agent we have to start the session, this could be annoying. To mitigate this, we can create a user systems for this 
+* Create his file on `~/.config/system/user/ssh-agent.service` and enable it
+
+```
+[Unit]
+Description=SSH key agent
+
+[Service]
+Type=simple
+Environment=SSH_AUTH_SOCK=%t/ssh-agent.socket
+ExecStart=/usr/bin/ssh-agent -D -a $SSH_AUTH_SOCK
+
+[Install]
+WantedBy=default.target
+```
+
 # Power management
-* If you are using a laptop then ```tlp``` is a great method to control your battery usage 
-* Then you enable by using these two command 
+* If you are using a laptop then ```tlp``` is an excellent method to control your battery usage 
+* Then you enable by using this two command 
 ```
 sudo systemctl enable tlp.service && sudo systemctl start tlp.service
 ```
