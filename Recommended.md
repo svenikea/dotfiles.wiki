@@ -43,7 +43,7 @@ WantedBy=graphical-session.target
 
 # SSH Agent
 * Sometimes when we add SSH key into ssh agent we have to start the session, this could be annoying. To mitigate this, we can create a user systems for this 
-* Create his file on `~/.config/system/user/ssh-agent.service` and enable it
+* Create his file on `~/.config/systemd/user/ssh-agent.service` and enable it
 * Then set the environment variable by exporting this to the shell ```echo export SH_AUTH_SOCK=$XDG_RUNTIME_DIR/ssh-agent.socket >> ~/.zshrc or ~/.bashrc```
 
 ```
