@@ -27,7 +27,7 @@ EndSection
 ```
 
 # Nvidia Optimus QT start at boot
-* Create this file ```~/.config/system/user/nvidia-optimus-qt.service``` then enable it
+* Create this file ```~/.config/systemd/user/nvidia-optimus-qt.service``` then enable it
 ```
 [Unit]
 Description=Optimus Manager
