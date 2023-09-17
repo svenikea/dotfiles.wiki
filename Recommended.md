@@ -81,3 +81,13 @@ sudo systemctl mask systemd-rfkill.socket
 ```sh
 sh -c "cd %f && lxterminal"
 ```
+
+# Fix Laptop brightness not working while using Nvidia driver
+
+* Go to `sudo vim /etc/default/grub` and add this piece of code to Grub config 
+
+```
+pcie_aspm=force acpi_osi=
+```
+
+Then Update reload Grub config `sudo grub-mkconfig -o /boot/grub/grub.cfg`
